@@ -1,0 +1,7 @@
+{
+  "name": "booking-system",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

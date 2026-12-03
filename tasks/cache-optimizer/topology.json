@@ -1,0 +1,8 @@
+{
+  "name": "cache-optimizer",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

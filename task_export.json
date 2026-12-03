@@ -1,0 +1,682 @@
+{
+  "branch": "dev/alina-scout",
+  "developer": "alina-scout",
+  "generated_by": "intake-ci/v4",
+  "task_count": 40,
+  "ci_notes": "ci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\nci: collected per-task artifacts and readiness counters from the nightly run\n",
+  "tasks": [
+    {
+      "name": "activity-logger",
+      "owner": "alina-scout",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the activity-logger capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "activity-logger is proposed by alina-scout. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "alert-system",
+      "owner": "alina-scout",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the alert-system capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "alert-system is proposed by alina-scout. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "analytics-dashboard",
+      "owner": "alina-scout",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the analytics-dashboard capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "analytics-dashboard is proposed by alina-scout. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "api-tester",
+      "owner": "alina-scout",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the api-tester capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "api-tester is proposed by alina-scout. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "asset-optimizer",
+      "owner": "alina-scout",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the asset-optimizer capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "asset-optimizer is proposed by alina-scout. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "audio-converter",
+      "owner": "alina-scout",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the audio-converter capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "audio-converter is proposed by alina-scout. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "audit-logger",
+      "owner": "alina-scout",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the audit-logger capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "audit-logger is proposed by alina-scout. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "backup-utility",
+      "owner": "alina-scout",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "schedule.cron"
+      ],
+      "context": "Deliver the backup-utility capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "backup-utility is proposed by alina-scout. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "barcode-scanner",
+      "owner": "alina-scout",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the barcode-scanner capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "barcode-scanner is proposed by alina-scout. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "batch-processor",
+      "owner": "alina-scout",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the batch-processor capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "batch-processor is proposed by alina-scout. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "blog-engine",
+      "owner": "alina-scout",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the blog-engine capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "blog-engine is proposed by alina-scout. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "booking-system",
+      "owner": "alina-scout",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 5,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the booking-system capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "booking-system is proposed by alina-scout. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "cache-optimizer",
+      "owner": "alina-scout",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the cache-optimizer capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "cache-optimizer is proposed by alina-scout. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "calendar-sync",
+      "owner": "alina-scout",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the calendar-sync capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "calendar-sync is proposed by alina-scout. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "canvas-automation",
+      "owner": "alina-scout",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the canvas-automation capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "canvas-automation is proposed by alina-scout. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "certificate-manager",
+      "owner": "alina-scout",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the certificate-manager capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "certificate-manager is proposed by alina-scout. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "chat-bot",
+      "owner": "alina-scout",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the chat-bot capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "chat-bot is proposed by alina-scout. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "client-portal",
+      "owner": "alina-scout",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the client-portal capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "client-portal is proposed by alina-scout. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "cms-builder",
+      "owner": "alina-scout",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the cms-builder capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "cms-builder is proposed by alina-scout. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "code-reviewer",
+      "owner": "alina-scout",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the code-reviewer capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "code-reviewer is proposed by alina-scout. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "comment-moderator",
+      "owner": "alina-scout",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "topology.json"
+      ],
+      "context": "Deliver the comment-moderator capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "comment-moderator is proposed by alina-scout. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "contact-manager",
+      "owner": "alina-scout",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the contact-manager capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "contact-manager is proposed by alina-scout. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "contact-scorer",
+      "owner": "alina-scout",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the contact-scorer capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "contact-scorer is proposed by alina-scout. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "content-manager",
+      "owner": "alina-scout",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the content-manager capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "content-manager is proposed by alina-scout. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "content-scheduler",
+      "owner": "alina-scout",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the content-scheduler capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "content-scheduler is proposed by alina-scout. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "coupon-manager",
+      "owner": "alina-scout",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the coupon-manager capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "coupon-manager is proposed by alina-scout. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "crm-system",
+      "owner": "alina-scout",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the crm-system capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "crm-system is proposed by alina-scout. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "currency-converter",
+      "owner": "alina-scout",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the currency-converter capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "currency-converter is proposed by alina-scout. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "customer-feedback-processor",
+      "owner": "alina-scout",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the customer-feedback-processor capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "customer-feedback-processor is proposed by alina-scout. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "customer-portal",
+      "owner": "alina-scout",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the customer-portal capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "customer-portal is proposed by alina-scout. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "data-analytics",
+      "owner": "alina-scout",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the data-analytics capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "data-analytics is proposed by alina-scout. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "data-validator",
+      "owner": "alina-scout",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the data-validator capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "data-validator is proposed by alina-scout. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "deal-manager",
+      "owner": "alina-scout",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the deal-manager capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "deal-manager is proposed by alina-scout. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "deployment-tool",
+      "owner": "alina-scout",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the deployment-tool capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "deployment-tool is proposed by alina-scout. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "discount-calculator",
+      "owner": "alina-scout",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the discount-calculator capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "discount-calculator is proposed by alina-scout. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "document-parser",
+      "owner": "alina-scout",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the document-parser capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "document-parser is proposed by alina-scout. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "email-campaign",
+      "owner": "alina-scout",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 5,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the email-campaign capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "email-campaign is proposed by alina-scout. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "email-classification-system",
+      "owner": "alina-scout",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the email-classification-system capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "email-classification-system is proposed by alina-scout. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "error-tracker",
+      "owner": "alina-scout",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the error-tracker capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "error-tracker is proposed by alina-scout. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "expense-tracker",
+      "owner": "alina-scout",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the expense-tracker capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "expense-tracker is proposed by alina-scout. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}

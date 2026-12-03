@@ -1,0 +1,7 @@
+{
+  "name": "document-parser",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

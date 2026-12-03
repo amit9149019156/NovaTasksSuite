@@ -1,0 +1,5 @@
+name: coupon-manager
+steps:
+  - extract
+  - transform
+  - load

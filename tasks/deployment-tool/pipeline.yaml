@@ -1,0 +1,5 @@
+name: deployment-tool
+steps:
+  - extract
+  - transform
+  - load

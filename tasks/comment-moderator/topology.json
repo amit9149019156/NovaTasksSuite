@@ -1,0 +1,8 @@
+{
+  "name": "comment-moderator",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

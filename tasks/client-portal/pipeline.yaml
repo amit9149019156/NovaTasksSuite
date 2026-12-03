@@ -1,0 +1,5 @@
+name: client-portal
+steps:
+  - extract
+  - transform
+  - load

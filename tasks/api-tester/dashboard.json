@@ -1,0 +1,7 @@
+{
+  "name": "api-tester",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

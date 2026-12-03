@@ -1,0 +1,8 @@
+{
+  "name": "email-campaign",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

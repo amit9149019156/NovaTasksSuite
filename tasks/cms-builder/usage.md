@@ -1,0 +1,3 @@
+# Usage
+
+    cms-builder --help

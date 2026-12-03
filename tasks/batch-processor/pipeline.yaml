@@ -1,0 +1,5 @@
+name: batch-processor
+steps:
+  - extract
+  - transform
+  - load

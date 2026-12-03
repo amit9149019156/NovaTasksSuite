@@ -1,0 +1,5 @@
+name: alert-system
+steps:
+  - extract
+  - transform
+  - load

@@ -1,0 +1,7 @@
+{
+  "name": "currency-converter",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}
