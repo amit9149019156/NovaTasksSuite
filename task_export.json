@@ -1,0 +1,211 @@
+{
+  "branch": "dev/farah-z",
+  "developer": "farah-z",
+  "generated_by": "intake-ci/v4",
+  "task_count": 12,
+  "ci_notes": "export produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\n",
+  "tasks": [
+    {
+      "name": "seo-optimizer",
+      "owner": "farah-z",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the seo-optimizer capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "seo-optimizer is proposed by farah-z. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "session-handler",
+      "owner": "farah-z",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the session-handler capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "session-handler is proposed by farah-z. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "shipment-tracker",
+      "owner": "farah-z",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the shipment-tracker capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "shipment-tracker is proposed by farah-z. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "shopping-cart",
+      "owner": "farah-z",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 5,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the shopping-cart capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "shopping-cart is proposed by farah-z. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "sitemap-generator",
+      "owner": "farah-z",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the sitemap-generator capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "sitemap-generator is proposed by farah-z. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "social-connector",
+      "owner": "farah-z",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the social-connector capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "social-connector is proposed by farah-z. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "social-publisher",
+      "owner": "farah-z",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the social-publisher capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "social-publisher is proposed by farah-z. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "status-checker",
+      "owner": "farah-z",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the status-checker capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "status-checker is proposed by farah-z. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "storage-manager",
+      "owner": "farah-z",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the storage-manager capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "storage-manager is proposed by farah-z. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "streaming-service",
+      "owner": "farah-z",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the streaming-service capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "streaming-service is proposed by farah-z. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "subtitle-generator",
+      "owner": "farah-z",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "usage.md"
+      ],
+      "context": "Deliver the subtitle-generator capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "subtitle-generator is proposed by farah-z. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "survey-builder",
+      "owner": "farah-z",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the survey-builder capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "survey-builder is proposed by farah-z. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}

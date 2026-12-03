@@ -1,0 +1,8 @@
+{
+  "name": "sitemap-generator",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

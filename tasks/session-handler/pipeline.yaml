@@ -1,0 +1,5 @@
+name: session-handler
+steps:
+  - extract
+  - transform
+  - load

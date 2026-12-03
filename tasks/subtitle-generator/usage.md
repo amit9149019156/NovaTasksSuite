@@ -1,0 +1,3 @@
+# Usage
+
+    subtitle-generator --help

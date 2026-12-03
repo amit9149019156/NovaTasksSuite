@@ -1,0 +1,5 @@
+name: streaming-service
+steps:
+  - extract
+  - transform
+  - load

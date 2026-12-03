@@ -1,0 +1,7 @@
+{
+  "name": "survey-builder",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}
