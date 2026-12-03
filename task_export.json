@@ -1,0 +1,211 @@
+{
+  "branch": "dev/dara-nm",
+  "developer": "dara-nm",
+  "generated_by": "intake-ci/v4",
+  "task_count": 12,
+  "ci_notes": "export produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\n",
+  "tasks": [
+    {
+      "name": "payment-processor",
+      "owner": "dara-nm",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the payment-processor capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "payment-processor is proposed by dara-nm. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "pdf-processor",
+      "owner": "dara-nm",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the pdf-processor capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "pdf-processor is proposed by dara-nm. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "pdf-report-generator",
+      "owner": "dara-nm",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the pdf-report-generator capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "pdf-report-generator is proposed by dara-nm. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "performance-monitor",
+      "owner": "dara-nm",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the performance-monitor capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "performance-monitor is proposed by dara-nm. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "permission-manager",
+      "owner": "dara-nm",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the permission-manager capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "permission-manager is proposed by dara-nm. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "personalization-service",
+      "owner": "dara-nm",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the personalization-service capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "personalization-service is proposed by dara-nm. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "photo-editor",
+      "owner": "dara-nm",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the photo-editor capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "photo-editor is proposed by dara-nm. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "price-tracker",
+      "owner": "dara-nm",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the price-tracker capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "price-tracker is proposed by dara-nm. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "product-catalog",
+      "owner": "dara-nm",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the product-catalog capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "product-catalog is proposed by dara-nm. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "product-comparator",
+      "owner": "dara-nm",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the product-comparator capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "product-comparator is proposed by dara-nm. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "proxy-server",
+      "owner": "dara-nm",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the proxy-server capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "proxy-server is proposed by dara-nm. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "qr-generator",
+      "owner": "dara-nm",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the qr-generator capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "qr-generator is proposed by dara-nm. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}

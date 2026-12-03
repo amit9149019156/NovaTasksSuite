@@ -1,0 +1,7 @@
+{
+  "name": "qr-generator",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

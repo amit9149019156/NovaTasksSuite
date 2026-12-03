@@ -1,0 +1,5 @@
+name: pdf-processor
+steps:
+  - extract
+  - transform
+  - load

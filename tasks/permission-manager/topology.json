@@ -1,0 +1,8 @@
+{
+  "name": "permission-manager",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}
