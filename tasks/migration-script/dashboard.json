@@ -1,0 +1,7 @@
+{
+  "name": "migration-script",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

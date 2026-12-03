@@ -1,0 +1,8 @@
+{
+  "name": "monitoring-agent",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "lead-tracker",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

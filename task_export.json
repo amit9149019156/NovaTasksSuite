@@ -1,0 +1,211 @@
+{
+  "branch": "dev/chen-li",
+  "developer": "chen-li",
+  "generated_by": "intake-ci/v4",
+  "task_count": 12,
+  "ci_notes": "export produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\n",
+  "tasks": [
+    {
+      "name": "lead-tracker",
+      "owner": "chen-li",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the lead-tracker capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "lead-tracker is proposed by chen-li. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "load-balancer",
+      "owner": "chen-li",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the load-balancer capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "load-balancer is proposed by chen-li. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "location-tracker",
+      "owner": "chen-li",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the location-tracker capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "location-tracker is proposed by chen-li. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "log-analyzer",
+      "owner": "chen-li",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the log-analyzer capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "log-analyzer is proposed by chen-li. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "loyalty-program",
+      "owner": "chen-li",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the loyalty-program capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "loyalty-program is proposed by chen-li. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "markdown-converter",
+      "owner": "chen-li",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the markdown-converter capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "markdown-converter is proposed by chen-li. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "media-organizer",
+      "owner": "chen-li",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the media-organizer capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "media-organizer is proposed by chen-li. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "migration-script",
+      "owner": "chen-li",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "dashboard.json"
+      ],
+      "context": "Deliver the migration-script capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "migration-script is proposed by chen-li. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "monitoring-agent",
+      "owner": "chen-li",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the monitoring-agent capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "monitoring-agent is proposed by chen-li. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "monthly-sales-analysis",
+      "owner": "chen-li",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the monthly-sales-analysis capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "monthly-sales-analysis is proposed by chen-li. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "network-analyzer",
+      "owner": "chen-li",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the network-analyzer capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "network-analyzer is proposed by chen-li. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "order-processor",
+      "owner": "chen-li",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the order-processor capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "order-processor is proposed by chen-li. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}
