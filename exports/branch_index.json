@@ -1,0 +1,12 @@
+{
+  "generated_by": "intake-ci/v4",
+  "branches": [
+    "dev/alina-scout",
+    "dev/bruno-k",
+    "dev/chen-li",
+    "dev/dara-nm",
+    "dev/emil-ort",
+    "dev/farah-z"
+  ],
+  "note": "each developer branch publishes a single task_export.json at the repository root"
+}
