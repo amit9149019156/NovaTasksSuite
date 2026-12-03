@@ -1,0 +1,211 @@
+{
+  "branch": "dev/emil-ort",
+  "developer": "emil-ort",
+  "generated_by": "intake-ci/v4",
+  "task_count": 12,
+  "ci_notes": "export produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\n",
+  "tasks": [
+    {
+      "name": "queue-manager",
+      "owner": "emil-ort",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 5,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the queue-manager capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "queue-manager is proposed by emil-ort. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "recommendation-engine",
+      "owner": "emil-ort",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the recommendation-engine capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "recommendation-engine is proposed by emil-ort. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "reminder-service",
+      "owner": "emil-ort",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the reminder-service capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "reminder-service is proposed by emil-ort. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "report-generator",
+      "owner": "emil-ort",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the report-generator capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "report-generator is proposed by emil-ort. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "resource-monitor",
+      "owner": "emil-ort",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the resource-monitor capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "resource-monitor is proposed by emil-ort. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "review-aggregator",
+      "owner": "emil-ort",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the review-aggregator capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "review-aggregator is proposed by emil-ort. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "robots-handler",
+      "owner": "emil-ort",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the robots-handler capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "robots-handler is proposed by emil-ort. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "sales-pipeline",
+      "owner": "emil-ort",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the sales-pipeline capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "sales-pipeline is proposed by emil-ort. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "scheduler",
+      "owner": "emil-ort",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the scheduler capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "scheduler is proposed by emil-ort. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "search-engine",
+      "owner": "emil-ort",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the search-engine capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "search-engine is proposed by emil-ort. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "security-scanner",
+      "owner": "emil-ort",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the security-scanner capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "security-scanner is proposed by emil-ort. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "sentiment-analyzer",
+      "owner": "emil-ort",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the sentiment-analyzer capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "sentiment-analyzer is proposed by emil-ort. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}

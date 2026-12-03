@@ -1,0 +1,5 @@
+name: review-aggregator
+steps:
+  - extract
+  - transform
+  - load

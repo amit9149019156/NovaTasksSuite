@@ -1,0 +1,7 @@
+{
+  "name": "sales-pipeline",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

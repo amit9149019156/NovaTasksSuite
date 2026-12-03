@@ -1,0 +1,3 @@
+# Usage
+
+    robots-handler --help
