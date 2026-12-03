@@ -1,0 +1,210 @@
+{
+  "branch": "dev/bruno-k",
+  "developer": "bruno-k",
+  "generated_by": "intake-ci/v4",
+  "task_count": 12,
+  "ci_notes": "export produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\nexport produced by the intake CI; do not hand-edit\n",
+  "tasks": [
+    {
+      "name": "feedback-collector",
+      "owner": "bruno-k",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the feedback-collector capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "feedback-collector is proposed by bruno-k. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "file-manager",
+      "owner": "bruno-k",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "pipeline.yaml"
+      ],
+      "context": "Deliver the file-manager capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "file-manager is proposed by bruno-k. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "follow-up-reminder",
+      "owner": "bruno-k",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the follow-up-reminder capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "follow-up-reminder is proposed by bruno-k. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "form-builder",
+      "owner": "bruno-k",
+      "profile": "data-dashboard",
+      "requirement_ref": "tasks/examples/data-dashboard.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "dashboard.json"
+      ],
+      "context": "Deliver the form-builder capability for the internal platform. It is a read-only dashboard over warehouse tables. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "form-builder is proposed by bruno-k. Scope covers the Data Dashboard profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "health-monitor",
+      "owner": "bruno-k",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the health-monitor capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "health-monitor is proposed by bruno-k. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "help-desk",
+      "owner": "bruno-k",
+      "profile": "ml-inference",
+      "requirement_ref": "tasks/examples/ml-inference.md",
+      "checks_passed": 6,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "model_card.md"
+      ],
+      "context": "Deliver the help-desk capability for the internal platform. It is a model serving endpoint with a published model card. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "help-desk is proposed by bruno-k. Scope covers the ML Inference Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "image-processor",
+      "owner": "bruno-k",
+      "profile": "integration-adapter",
+      "requirement_ref": "tasks/examples/integration-adapter.md",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "mapping.yaml"
+      ],
+      "context": "Deliver the image-processor capability for the internal platform. It is a connector that maps two external schemas. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "image-processor is proposed by bruno-k. Scope covers the Integration Adapter profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "insights-engine",
+      "owner": "bruno-k",
+      "profile": "scheduler-job",
+      "requirement_ref": "tasks/examples/scheduler-job.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "schedule.cron"
+      ],
+      "context": "Deliver the insights-engine capability for the internal platform. It is a cron driven recurring job. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "insights-engine is proposed by bruno-k. Scope covers the Scheduler Job profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "inventory-management",
+      "owner": "bruno-k",
+      "profile": "rest-api",
+      "requirement_ref": "tasks/examples/rest-api.md",
+      "checks_passed": 7,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "openapi.yaml"
+      ],
+      "context": "Deliver the inventory-management capability for the internal platform. It is an HTTP service with documented request and response contracts. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "inventory-management is proposed by bruno-k. Scope covers the REST API Service profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "inventory-tracker",
+      "owner": "bruno-k",
+      "profile": "batch-etl",
+      "requirement_ref": "tasks/examples/batch-etl.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md"
+      ],
+      "context": "Deliver the inventory-tracker capability for the internal platform. It is a scheduled batch import/transform pipeline. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "inventory-tracker is proposed by bruno-k. Scope covers the Batch ETL Pipeline profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "invoice-generator",
+      "owner": "bruno-k",
+      "profile": "cli-tool",
+      "requirement_ref": "tasks/examples/cli-tool.md",
+      "checks_passed": 8,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "usage.md"
+      ],
+      "context": "Deliver the invoice-generator capability for the internal platform. It is a terminal utility with a documented command surface. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "invoice-generator is proposed by bruno-k. Scope covers the Command Line Tool profile; see the cited pattern reference for the expected artifact set."
+    },
+    {
+      "name": "kafka-topology-service",
+      "owner": "bruno-k",
+      "profile": "stream-processor",
+      "requirement_ref": "tasks/examples/stream-processor-legacy.md",
+      "checks_passed": 9,
+      "checks_total": 10,
+      "files": [
+        "docs/task.md",
+        "evaluation/main.py",
+        "solution/main.py",
+        "README.md",
+        "topology.json"
+      ],
+      "context": "Deliver the kafka-topology-service capability for the internal platform. It is a long-running consumer of a message stream. The service must run unattended in staging and expose enough documentation for another team to operate it.",
+      "summary": "kafka-topology-service is proposed by bruno-k. Scope covers the Stream Processor profile; see the cited pattern reference for the expected artifact set."
+    }
+  ]
+}

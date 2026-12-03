@@ -1,0 +1,8 @@
+{
+  "name": "kafka-topology-service",
+  "topics": [
+    "inbound",
+    "retry"
+  ],
+  "sink": "warehouse"
+}

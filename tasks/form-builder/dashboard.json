@@ -1,0 +1,7 @@
+{
+  "name": "form-builder",
+  "panels": [
+    "volume",
+    "latency"
+  ]
+}

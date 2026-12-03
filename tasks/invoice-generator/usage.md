@@ -1,0 +1,3 @@
+# Usage
+
+    invoice-generator --help
